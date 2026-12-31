@@ -57,3 +57,5 @@ Visit [Django Quickstart](https://docs.djangoproject.com/en/5.0/intro/tutorial01
 
 Happy coding! 🙂# week5
 # project1
+# project1
+# week_5
